@@ -8,7 +8,7 @@ public:
     /// @brief Creates a new `StartCountdownLayout`.
     StartCountdownLayout();
 
-    /// @brief Initializes the `StartCountdownLayout`, places it  into the scene, and begins the countdown.
+    /// @brief Initializes the `StartCountdownLayout`, places it into the scene, and begins the countdown.
     /// @param rIter Unused.
     virtual void init(const JMapInfoIter& rIter);
 
